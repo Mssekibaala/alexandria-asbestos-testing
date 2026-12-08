@@ -1,0 +1,7 @@
+name = "spokane-asbestos-testing"
+pages_build_output_dir = "./dist"
+
+[[d1_databases]]
+binding = "ENQUIRIES_DB"
+database_name = "spokane-enquiries"
+database_id = "8c941169-1f2c-4565-8012-ef0a775e7d35"

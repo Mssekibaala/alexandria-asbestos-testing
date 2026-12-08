@@ -1,0 +1,13 @@
+name = "alexandria-asbestos-testing"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-07"
+
+[env.production.vars]
+CLOUDFLARE_ACCOUNT_ID = "65dd47c64bb53a48f80acf72f4ce6ce9"
+ENQUIRY_NOTIFICATION_FROM = "notifications@alexandria-asbestos-testing.com"
+ENQUIRY_NOTIFICATION_TO = "ssegu2@gmail.com"
+
+[[env.production.d1_databases]]
+binding = "ENQUIRIES_DB"
+database_name = "alexandria-enquiries"
+database_id = "e5bc4ceb-3de8-4016-a3d9-76f80d68ec07"
