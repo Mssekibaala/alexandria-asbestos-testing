@@ -216,11 +216,6 @@ export async function onRequestPost({ request, env }) {
     );
   }
 
-  console.log("Alexandria runtime configuration:", {
-    turnstileSecretPresent: Boolean(env.TURNSTILE_SECRET_KEY),
-    enquiriesDbPresent: Boolean(env.ENQUIRIES_DB),
-  });
-
   if (!env.TURNSTILE_SECRET_KEY) {
     return jsonResponse(
       { success: false, message: "The enquiry service is not yet configured." },
